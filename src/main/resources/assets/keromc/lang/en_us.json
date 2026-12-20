@@ -1,0 +1,13 @@
+{
+  "itemGroup.keromc": "Example Mod Tab",
+  "block.keromc.example_block": "Example Block",
+  "item.keromc.example_item": "Example Item",
+
+  "keromc.configuration.title": "kero-mc Configs",
+  "keromc.configuration.section.keromc.common.toml": "kero-mc Configs",
+  "keromc.configuration.section.keromc.common.toml.title": "kero-mc Configs",
+  "keromc.configuration.items": "Item List",
+  "keromc.configuration.logDirtBlock": "Log Dirt Block",
+  "keromc.configuration.magicNumberIntroduction": "Magic Number Text",
+  "keromc.configuration.magicNumber": "Magic Number"
+}
