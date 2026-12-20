@@ -24,7 +24,7 @@ license="${mod_license}"
 modId="keromc" #mandatory
 
 # The version number of the mod
-version="0.01" #mandatory
+version="0.0.1" #mandatory
 
 # A display name for the mod
 displayName="Kero Control Panel" #mandatory
